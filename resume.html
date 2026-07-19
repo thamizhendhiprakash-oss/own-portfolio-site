@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Morgan | Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #07111f;
+        --panel: rgba(8, 15, 29, 0.78);
+        --text: #f2f7ff;
+        --muted: #9fb0ca;
+        --accent: #72d5ff;
+        --border: rgba(255, 255, 255, 0.1);
+      }
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Inter", sans-serif;
+        color: var(--text);
+        background: linear-gradient(135deg, var(--bg), #111c34 55%, #1b2a4a);
+        min-height: 100vh;
+      }
+      a { color: inherit; text-decoration: none; }
+      main { width: min(900px, calc(100% - 2rem)); margin: 2rem auto 3rem; }
+      .card { background: var(--panel); border: 1px solid var(--border); border-radius: 1.4rem; padding: 2rem; box-shadow: 0 20px 60px rgba(2, 8, 23, 0.35); }
+      .top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+      h1, h2, h3, p { margin: 0; }
+      .accent { color: var(--accent); }
+      .meta { color: var(--muted); margin-top: 0.35rem; }
+      .btn { display: inline-flex; align-items: center; justify-content: center; padding: 0.8rem 1rem; border-radius: 999px; background: linear-gradient(135deg, var(--accent), #fff); color: #041120; font-weight: 700; }
+      section { margin-top: 1.4rem; }
+      ul { margin: 0.6rem 0 0; padding-left: 1.1rem; color: var(--muted); line-height: 1.7; }
+      .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+      .subcard { padding: 1rem; border-radius: 1rem; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); }
+      @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <div class="top">
+          <div>
+            <h1>Alex Morgan</h1>
+            <p class="meta">Frontend Developer • UI Designer • Creative Technologist</p>
+          </div>
+          <a class="btn" href="index.html">Back to Portfolio</a>
+        </div>
+
+        <section>
+          <h2 class="accent">Professional Summary</h2>
+          <p class="meta">I am a final-year Information Technology student with a strong passion for coding, leadership, and continuous self-development. I enjoy emerging technologies, creative problem-solving, and collaborative teamwork, and I aim to grow into a skilled, responsible, and empathetic professional.</p>
+        </section>
+
+        <section>
+          <h2 class="accent">Personal Information</h2>
+          <div class="grid">
+            <div class="subcard">
+              <ul>
+                <li><strong>Name:</strong> Kavya Narayanan</li>
+                <li><strong>Age:</strong> 20 years</li>
+                <li><strong>Course:</strong> B.Tech – Information Technology</li>
+              </ul>
+            </div>
+            <div class="subcard">
+              <ul>
+                <li><strong>Institution:</strong> Sri Krishna College of Engineering and Technology, Coimbatore</li>
+                <li><strong>Current Year:</strong> Final Year (2025 Batch)</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="accent">Academic Background</h2>
+          <ul>
+            <li>Completed mini-projects in HTML, JavaScript, and Python for web-based solutions.</li>
+            <li>Completed SSLC and HSC with distinction, scoring 94% in Class X and 96% in Class XII (State Board).</li>
+            <li>Currently pursuing B.Tech with a CGPA of 8.7/10.</li>
+            <li>Excelled in core subjects such as Data Structures, Database Management Systems, and Web Development.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 class="accent">Strengths & Talents</h2>
+          <ul>
+            <li>Logical thinking and strong programming problem-solving skills.</li>
+            <li>Effective time management and ability to balance academics with extracurricular commitments.</li>
+            <li>Leadership experience as Head of the college IT Club.</li>
+            <li>Adaptability to new technologies and fast learning in dynamic environments.</li>
+            <li>Confident communication skills demonstrated through paper presentations at state-level symposia.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 class="accent">Achievements</h2>
+          <ul>
+            <li>Won First Place in the State-Level Hackathon conducted by Anna University.</li>
+            <li>Secured the Best Project Award for developing a Student Feedback Portal using PHP and MySQL.</li>
+            <li>Completed Google Cloud Foundations and Infosys Springboard courses.</li>
+            <li>Served as an NSS volunteer and coordinated digital literacy camps in rural schools.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 class="accent">Skills & Competencies</h2>
+          <div class="grid">
+            <div class="subcard">
+              <h3>Technical Skills</h3>
+              <ul>
+                <li>Programming Languages: Python, Java, C++</li>
+                <li>Web Technologies: HTML5, CSS, JavaScript, React</li>
+                <li>Database Management: MySQL, MongoDB</li>
+                <li>Tools & Platforms: GitHub, VS Code, Figma</li>
+              </ul>
+            </div>
+            <div class="subcard">
+              <h3>Soft Skills</h3>
+              <ul>
+                <li>Critical Thinking</li>
+                <li>Public Speaking</li>
+                <li>Team Collaboration</li>
+                <li>Conflict Resolution</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="accent">Internship Experience</h2>
+          <div class="subcard">
+            <h3>TCS iON Virtual Internship</h3>
+            <p class="meta">Web Development Intern • May–June 2024</p>
+            <ul>
+              <li>Developed front-end prototypes using React and Bootstrap.</li>
+              <li>Assisted in API integration and UI testing.</li>
+              <li>Enhanced understanding of live project cycles and improved coding efficiency.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="accent">Career Goals</h2>
+          <ul>
+            <li><strong>Short-term:</strong> To secure a Software Developer role in an MNC such as Infosys, TCS, or Accenture.</li>
+            <li><strong>Long-term:</strong> To become a Solution Architect or Tech Lead and develop scalable digital solutions.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 class="accent">Interests & Values</h2>
+          <ul>
+            <li>Reading technology blogs and research papers.</li>
+            <li>Photography and participation in college media activities.</li>
+            <li>Learning languages such as Korean and French basics.</li>
+            <li>Community service through tree-planting and digital awareness camps.</li>
+            <li>Values include integrity, discipline, perseverance, and empathy.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 class="accent">Contact</h2>
+          <ul>
+            <li>Email: kavya@example.com</li>
+            <li>Location: Coimbatore, Tamil Nadu</li>
+            <li>Portfolio: <a class="accent" href="index.html">kavyanarayanan.dev</a></li>
+          </ul>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
